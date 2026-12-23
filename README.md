@@ -2,6 +2,8 @@
 
 **ChatGPT 和 Google AI 的会员都开了，怎么还得我吭哧吭哧来回传话？**
 
+**不想用Orca/T3code这类很重的多Agent协作？**
+
 在 Codex 里写好一版方案，复制给 Gemini，补一遍项目背景，再把意见贴回去。改了两轮才发现，Gemini 还在评第一版。
 
 OGMi 把 Windows 上的 **Codex** 和 **Antigravity CLI（`agy`）** 连起来。你可以让 GPT 和 Gemini 先各写一稿，再互相评审，也可以在独立气泡里单独问 Gemini 一句。
