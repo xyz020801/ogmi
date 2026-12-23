@@ -10,9 +10,9 @@ OGMi 把 Windows 上的 **Codex** 和 **Antigravity CLI（`agy`）** 连起来�
 
 Windows x64 · 中文界面 · 3.8.0-beta.1　｜　[English](README.en.md) · [安装](#安装) · [隐私说明](PRIVACY.md)
 
-## 在 Codex 里说一句
+## 在 Codex 里直接发
 
-> 用 OGMi Community，你俩各自想一遍，再互相评审。订单提交超时了，客户端能直接重试三次吗？
+> 用 OGMi ，你俩各自想一遍，再互相评审。订单提交超时了，客户端能直接重试三次吗？
 
 ![GPT 龙娘和 Gemini 猫娘的两份原稿。Codex 建议重用请求编号，Gemini 建议先查订单状态。](docs/community-drafts.png)
 
