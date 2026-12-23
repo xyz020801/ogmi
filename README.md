@@ -1,6 +1,6 @@
 # OGMi · 让 GPT 和 Gemini 互相挑错
 
-**ChatGPT 和 Google AI 的会员都开了，怎么还得我来回传话？**
+**ChatGPT 和 Google AI 的会员都开了，怎么还得我吭哧吭哧来回传话？**
 
 在 Codex 里写好一版方案，复制给 Gemini，补一遍项目背景，再把意见贴回去。改了两轮才发现，Gemini 还在评第一版。
 
@@ -29,7 +29,7 @@ Windows x64 · 中文界面 · 3.8.0-beta.1　｜　[English](README.en.md) · [
 
 </details>
 
-## 只想单独问 Gemini 一句？
+## 只想问问 Gemini 单独什么看法？
 
 工作台运行时，聚焦本机 Codex 对话，按 **Ctrl + Alt + G** 打开气泡。默认只发你输入的文字。想让 Gemini 看代码或对话，可以先预览材料，再决定发哪些。聊完只把选中的几句话交回 Codex，或把讨论留在气泡里。
 
