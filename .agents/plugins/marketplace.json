@@ -1,0 +1,10 @@
+{
+  "name": "ogmi-community",
+  "interface": {"displayName": "OGMi Community"},
+  "plugins": [{
+    "name": "ogmi-public",
+    "source": {"source": "local", "path": "./plugins/ogmi"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}

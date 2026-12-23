@@ -1,0 +1,3 @@
+attempt,checkout,server_action,client_result,orders
+1,CART-1,create,timeout,1
+2,CART-1,create,success,2

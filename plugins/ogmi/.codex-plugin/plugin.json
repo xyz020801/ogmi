@@ -1,0 +1,17 @@
+{
+  "name": "ogmi-public",
+  "version": "3.8.0-beta.1",
+  "author": {"name":"OGMi contributors"},
+  "description": "Get a second opinion from Gemini in Codex on Windows. Choose evidence, exchange independent drafts and keep project decisions locally.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OGMi Community",
+    "shortDescription": "Ask Gemini or compare independent reviews in Codex.",
+    "longDescription": "Review selected evidence with Gemini using Antigravity CLI. Independent proposals stay sealed until both drafts are ready. Windows, Chinese UI.",
+    "category": "Productivity",
+    "developerName": "OGMi contributors",
+    "logo": "./art/ogmi.svg",
+    "brandColor": "#6052D4",
+    "defaultPrompt": ["用 OGMi Community 打开气泡", "用 OGMi 让你俩各自想一遍，再互相评审"]
+  }
+}
