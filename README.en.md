@@ -1,6 +1,8 @@
 # OGMi · Let GPT and Gemini review each other’s work
 
-**Already paying for ChatGPT and Google AI? Why are you still carrying messages between them?**
+**Already paying for ChatGPT and Google AI? Why are you still doing all the legwork, shuttling messages back and forth?**
+
+**Would you rather skip a full multi-agent setup like Orca or T3 Code?**
 
 You copy a proposal from Codex to Gemini, explain the project again, and paste the feedback back into Codex. Two revisions later, Gemini is still looking at the first draft.
 
@@ -10,9 +12,9 @@ OGMi connects **Codex** and **Antigravity CLI (`agy`)** on Windows. Ask GPT and 
 
 Windows x64 · Chinese interface · 3.8.0-beta.1　｜　[简体中文](README.md) · [Installation](#installation) · [Privacy](PRIVACY.md)
 
-## Try this in Codex
+## Send this directly in Codex
 
-> Use OGMi Community. Each of you should write a proposal independently, then review each other’s work. If checkout times out, should the client retry three times?
+> Use OGMi. Each of you should write a proposal independently, then review each other’s work. If checkout times out, should the client retry three times?
 
 ![Two drafts. Codex suggests reusing a request ID and Gemini suggests checking order status first.](docs/community-drafts.png)
 
@@ -29,7 +31,7 @@ That gives you a concrete test. Drop the response after the server creates the o
 
 </details>
 
-## Want to ask Gemini on the side?
+## Just want Gemini’s take?
 
 With the workbench running, focus a local Codex conversation and press **Ctrl + Alt + G**. The bubble sends only what you type by default. Preview any code or conversation excerpts before sharing. Return selected lines to Codex or leave the discussion in the bubble.
 
